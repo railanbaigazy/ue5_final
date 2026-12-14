@@ -1,0 +1,59 @@
+# ---------------------------------------------------
+# Unreal Engine .gitignore
+# ---------------------------------------------------
+
+# Visual Studio / Rider / VS Code files
+.vs/
+.vscode/
+.idea/
+*.sln
+*.suo
+*.opensdf
+*.sdf
+*.VC.db
+*.VC.VC.opendb
+
+# Xcode
+*.xcworkspace/
+*.xcodeproj/
+
+# Compiled source
+*.o
+*.obj
+*.exe
+*.dll
+*.pdb
+*.lib
+*.a
+
+# Unreal Engine generated/intermediate folders
+Binaries/
+Build/
+DerivedDataCache/
+Intermediate/
+Saved/
+.ue4dependencies
+*.VC.db
+*.opensdf
+
+# macOS
+.DS_Store
+
+# Packaged builds
+Builds/
+
+# Crash reports
+CrashReportClient/
+
+# Precompiled headers / shader caches
+*.pch
+
+# Editor generated
+*.uasset.bak
+*.umap.bak
+
+# Local MCP capability token - never commit secrets
+Saved/MCP/
+
+# Raw source downloads (Mixamo FBX etc.) - imported copies live in Content/
+SourceArt/
